@@ -12,6 +12,7 @@ public class MainApp {
     while (true) {
       System.out.println("\n=== 대학교 학사 관리 시스템 ===");
       System.out.println("1. 학생 등록");
+      System.out.println("");
       System.out.println("0. 종료");
       System.out.print("선택 >> ");
 
