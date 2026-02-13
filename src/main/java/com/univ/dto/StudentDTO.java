@@ -1,5 +1,7 @@
 package com.univ.dto;
 
+// DTO - Data Transfer Object
+// DB의 테이블과 1:1로 매칭되는 자바 객체
 public class StudentDTO {
   private int studentId;
   private String name;
